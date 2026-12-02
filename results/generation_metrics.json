@@ -2,37 +2,37 @@
   {
     "model_key": "MiniLM",
     "chunk_size": 512,
-    "latency_ms": 1107.17,
+    "latency_ms": 1100.45,
     "qa_source": "manual",
-    "Answer Relevance": 0.7283,
-    "Faithfulness": 0.997,
-    "Context Precision": 0.9867
+    "Answer Relevance": 0.6948,
+    "Faithfulness": 0.9663,
+    "Context Precision": 0.988
   },
   {
     "model_key": "MPNet",
     "chunk_size": 512,
-    "latency_ms": 979.65,
+    "latency_ms": 1206.98,
     "qa_source": "manual",
-    "Answer Relevance": 0.7194,
-    "Faithfulness": 0.9952,
-    "Context Precision": 0.9867
+    "Answer Relevance": 0.7292,
+    "Faithfulness": 0.9802,
+    "Context Precision": 0.99
   },
   {
     "model_key": "BGE",
     "chunk_size": 512,
-    "latency_ms": 1271.72,
+    "latency_ms": 1185.07,
     "qa_source": "manual",
-    "Answer Relevance": 0.9116,
-    "Faithfulness": 0.9887,
+    "Answer Relevance": 0.9123,
+    "Faithfulness": 0.9862,
     "Context Precision": 1.0
   },
   {
     "model_key": "BM25",
     "chunk_size": 512,
-    "latency_ms": 1437.31,
+    "latency_ms": 1077.28,
     "qa_source": "manual",
-    "Answer Relevance": 0.1253,
-    "Faithfulness": 0.9863,
+    "Answer Relevance": 0.1416,
+    "Faithfulness": 0.9879,
     "Context Precision": 1.0
   }
 ]

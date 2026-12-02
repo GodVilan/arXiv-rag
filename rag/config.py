@@ -82,7 +82,7 @@ GEMINI_RPM = 60    # AI Pro / paid tier
 RETRIEVAL_EVAL_SAMPLES = 100
 
 # How many QA pairs for generation eval (1 API call each, keep small)
-GENERATION_EVAL_SAMPLES = 30
+GENERATION_EVAL_SAMPLES = 100
 
 # ──────────────────────────────────────────────
 # Secrets (loaded from .env if present)

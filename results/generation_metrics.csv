@@ -1,5 +1,5 @@
 model_key,chunk_size,latency_ms,qa_source,Answer Relevance,Faithfulness,Context Precision
-MiniLM,512,1107.17,manual,0.7283,0.997,0.9867
-MPNet,512,979.65,manual,0.7194,0.9952,0.9867
-BGE,512,1271.72,manual,0.9116,0.9887,1.0
-BM25,512,1437.31,manual,0.1253,0.9863,1.0
+MiniLM,512,1100.45,manual,0.6948,0.9663,0.988
+MPNet,512,1206.98,manual,0.7292,0.9802,0.99
+BGE,512,1185.07,manual,0.9123,0.9862,1.0
+BM25,512,1077.28,manual,0.1416,0.9879,1.0
